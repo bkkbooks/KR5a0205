@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0205/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0205/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 九天三茅司命仙燈儀
+  date: '2015-08-28 23:40:53.986357'
+  source:
+    repository: kanripo
+    path: KR5a0205
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0205_000-HFL.yaml, hash: 'sha256:1e4f28bc7ca731f01a3433d7c3b0362661300a096657f1add1421caf624d5b01'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0205_000-HFL.markers.yaml, hash: 'sha256:60517fa6822d8ddac996e6dc41a75753812b83a35d907d61900fccc329fce512'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0205_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1366
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:7907c31c1a505725b883f4f425f52aaa21d868eca91dea037cd9df3f9724d507
